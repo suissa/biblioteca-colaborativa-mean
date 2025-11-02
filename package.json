@@ -34,10 +34,10 @@
     "mean-logger": "latest",
     "bower": "latest",
     "cheerio": "~0.12.4",
-    "request": "~2.27.0",
+    "request": "~2.88.2",
     "activator": "~0.2.8",
     "iconv": "~2.0.7",
-    "nodemailer": "~0.5.9"
+    "nodemailer": "~7.0.10"
   },
   "devDependencies": {
     "supertest": "latest",
